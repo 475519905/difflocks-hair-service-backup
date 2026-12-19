@@ -8,14 +8,6 @@
 - `local_deploy/` - 本地部署脚本，负责创建 Web 虚拟环境、生成本地 `.env`、启动服务。
 - `blender_plugin/` - Blender 插件源码，能把图片提交到服务端并把生成的 `hair.blend` 导回当前场景。
 
-## 不包含的内容
-
-为了安全和体积控制，Git 仓库不包含：
-
-- 服务器 `.env`、密码、Cookie、令牌。
-- DiffLocks checkpoints、数据集、生成任务输出。
-- `runtime_data/`、`third_party/`、`.venv*`、`.blend`、`.npz` 等运行时文件。
-
 ## 本地快速部署
 
 Windows:
@@ -38,7 +30,7 @@ bash ./local_deploy/start_linux.sh
 http://127.0.0.1:7860
 ```
 
-DiffLocks 官方代码仓库为 `https://github.com/Meshcapade/difflocks`。权重需要按官方授权流程单独下载并放到 DiffLocks 代码要求的位置，本仓库不会分发 checkpoint。
+DiffLocks 上游代码仓库为 `https://github.com/Meshcapade/difflocks`，请自行下载对应权重文件并放置到 DiffLocks 代码要求的目录。
 
 如果要让安装脚本尝试安装 DiffLocks 的 `requirements.txt`，Windows 增加 `-InstallDiffLocksDeps`，Linux 增加 `--install-difflocks-deps`。NATTEN、FlashAttention-2、CUDA/PyTorch 版本仍需要按本机显卡环境确认。
 

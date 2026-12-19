@@ -1,6 +1,6 @@
 # 本地部署说明
 
-本地部署包负责启动 Web 服务和连接 Blender/DiffLocks，不包含 DiffLocks checkpoint。
+本地部署包负责启动 Web 服务并连接 Blender 与 DiffLocks。
 
 ## 前置条件
 

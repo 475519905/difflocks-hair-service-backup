@@ -17,5 +17,6 @@ example_cache/
 *.zip
 *.blend
 *.npz
+*.bak*
 blender_plugin/dist/
 
